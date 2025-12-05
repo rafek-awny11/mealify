@@ -1,0 +1,68 @@
+/* mobil first */
+/* s */
+@media screen and (min-width: 640px){
+    
+}
+  
+/* md*/
+@media screen and (min-width: 768px){
+    .nav-bar{
+       
+        color: black;
+         position: fixed;
+          top: 0;
+         width: 100%;
+    }
+    .container{
+        width: 80%;
+        margin: auto;
+        display: flex;
+        
+        align-items: center;
+        
+    }
+    .menu-bar ul{
+        display: flex;
+        gap: 20px;
+
+    }
+    .home{
+        
+        background-color: #eee;
+       
+    }
+    .text-home{
+        width: 30%;
+        
+    }
+    .home-container{
+        width: 80%;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        
+        align-items: center;
+        height: 100vh;
+        background-color: #eee;   
+    }
+    .hero{
+        width:40%;
+    
+    }
+   
+}
+/* lg */
+@media screen and (min-width: 1024px){
+  
+
+
+}
+/* xl */
+@media screen and (min-width: 1280px){
+    
+}
+/* xxl */
+@media screen and (min-width: 1536px){
+    
+}
+    
